@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Full-Stack Developer Portfolio — Your Name</title>
+  <meta name="description" content="Portfolio of a Full-Stack Developer showcasing projects, skills, and contact information. Built with accessibility and SEO best practices.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="site-title">Your Name — Full-Stack Developer</h1>
+      <nav role="navigation" aria-label="Primary navigation" class="main-nav">
+        <ul>
+          <li><a href="#about-me">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" role="main" class="container">
+
+    <section id="about-me" aria-labelledby="about-heading">
+      <h2 id="about-heading">About Me</h2>
+      <p>
+        I am a pragmatic Full-Stack Developer with experience building web applications using modern
+        technologies. I focus on building accessible, maintainable, and performant applications.
+        Comfortable with both front-end frameworks and back-end services, I enjoy solving real-world
+        problems and learning new tools to deliver value.
+      </p>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Projects</h2>
+
+      <article class="project" aria-labelledby="project1-title">
+        <figure>
+          <img src="images/taskmaster.png" alt="TaskMaster app screenshot showing task list and calendar" width="600" height="350">
+          <figcaption>TaskMaster — Productivity app (Task list + calendar)</figcaption>
+        </figure>
+        <div class="project-body">
+          <h3 id="project1-title">TaskMaster — Productivity App</h3>
+          <p>Full-stack single-page app for task management with offline-first support, real-time sync, and scheduling. Built with React, IndexedDB for offline storage, and a .NET Core REST API.</p>
+          <p><a href="#" aria-label="View TaskMaster repository">Repository</a> • <a href="#" aria-label="View TaskMaster live demo">Live demo</a></p>
+        </div>
+      </article>
+
+      <article class="project" aria-labelledby="project2-title">
+        <figure>
+          <img src="images/shopease.png" alt="ShopEase e-commerce storefront mockup with product grid" width="600" height="350">
+          <figcaption>ShopEase — E-commerce platform</figcaption>
+        </figure>
+        <div class="project-body">
+          <h3 id="project2-title">ShopEase — E-commerce Platform</h3>
+          <p>Scalable e-commerce platform with product management, shopping cart, and payments integration. Server-side rendered storefront and RESTful management API. Built with Node.js, Express, and PostgreSQL.</p>
+          <p><a href="#" aria-label="View ShopEase repository">Repository</a> • <a href="#" aria-label="View ShopEase live demo">Live demo</a></p>
+        </div>
+      </article>
+
+      <article class="project" aria-labelledby="project3-title">
+        <figure>
+          <img src="images/studyportal.png" alt="StudyPortal LMS dashboard showing courses and progress" width="600" height="350">
+          <figcaption>StudyPortal — Learning Management System</figcaption>
+        </figure>
+        <div class="project-body">
+          <h3 id="project3-title">StudyPortal — Learning Management System</h3>
+          <p>Learning management system with course authoring, role-based access, and analytics. Implements server-side authentication, role permissions, and reporting. Built with ASP.NET Core and a React front-end.</p>
+          <p><a href="#" aria-label="View StudyPortal repository">Repository</a> • <a href="#" aria-label="View StudyPortal live demo">Live demo</a></p>
+        </div>
+      </article>
+
+    </section>
+
+    <section id="skills" aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Skills</h2>
+      <ul class="skills-list">
+        <li>HTML5, CSS3, JavaScript (ES6+)</li>
+        <li>React, Redux / State Management</li>
+        <li>C#, ASP.NET Core, Entity Framework</li>
+        <li>Node.js, Express, REST APIs</li>
+        <li>SQL (PostgreSQL, MySQL) & NoSQL (MongoDB)</li>
+        <li>Docker, CI/CD (GitHub Actions, Azure Pipelines)</li>
+        <li>Unit & Integration Testing (xUnit, Jest)</li>
+        <li>Accessibility (WCAG), Performance Optimization</li>
+        <li>Git, Agile workflows</li>
+      </ul>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact</h2>
+
+      <form action="#" method="post" aria-label="Contact form" class="contact-form">
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required aria-required="true">
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required aria-required="true">
+        </div>
+
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required aria-required="true"></textarea>
+        </div>
+
+        <div class="form-row">
+          <button type="submit" class="btn-primary">Send message</button>
+        </div>
+      </form>
+
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year">2025</span> Your Name. Built with accessibility and SEO best practices.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Accessibility helpers
+    // Update year automatically
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Enable keyboard focus styles for mouse users
+    (function(){
+      function handleFirstTab(e) {
+        if (e.key === 'Tab') {
+          document.documentElement.classList.add('user-is-tabbing');
+          window.removeEventListener('keydown', handleFirstTab);
+        }
+      }
+      window.addEventListener('keydown', handleFirstTab);
+    })();
+  </script>
+</body>
+</html>

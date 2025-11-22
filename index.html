@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>John Doe — Full-Stack Developer</title>
+    <meta name="description" content="John Doe — Full-Stack Developer. Portfolio showcasing projects, skills and contact information. Built with accessibility and SEO best practices.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+        <!-- JSON-LD structured data for SEO (replace URLs/social links with your real ones) -->
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "John Doe",
+            "jobTitle": "Full-Stack Developer",
+            "url": "https://example.com/",
+            "sameAs": [
+                "https://github.com/your-username",
+                "https://www.linkedin.com/in/your-profile"
+            ],
+            "worksFor": {
+                "@type": "Organization",
+                "name": "Your Company or Freelance"
+            }
+        }
+        </script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <h1 class="site-title">John Doe — Full-Stack Developer</h1>
+            <!-- Mobile nav toggle -->
+            <button class="nav-toggle" id="navToggle" aria-controls="primary-navigation" aria-expanded="false" aria-label="Open navigation">
+                <span class="bar" aria-hidden="true"></span>
+                <span class="bar" aria-hidden="true"></span>
+                <span class="bar" aria-hidden="true"></span>
+            </button>
+            <nav role="navigation" aria-label="Primary navigation" id="primary-navigation" class="main-nav">
+                <ul>
+                    <li><a href="#about-me">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main" role="main" class="container">
+
+        <section id="about-me" aria-labelledby="about-heading">
+            <h2 id="about-heading">About Me</h2>
+            <p>
+                I am a pragmatic Full-Stack Developer with experience building web applications using modern
+                technologies. I focus on building accessible, maintainable, and performant applications.
+                Comfortable with both front-end frameworks and back-end services, I enjoy solving real-world
+                problems and learning new tools to deliver value.
+            </p>
+        </section>
+
+        <section id="projects" aria-labelledby="projects-heading">
+            <h2 id="projects-heading">Projects</h2>
+
+            <!-- Project filters -->
+            <div class="projects-filters" role="toolbar" aria-label="Filter projects">
+                <button class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+                <button class="filter-btn" data-filter="productivity">Productivity</button>
+                <button class="filter-btn" data-filter="ecommerce">E-commerce</button>
+                <button class="filter-btn" data-filter="lms">LMS</button>
+            </div>
+            <!-- Announcer for screen readers when filters change -->
+            <div id="projectsStatus" class="sr-only" role="status" aria-live="polite"></div>
+
+            <div class="projects-grid">
+
+            <article class="project" data-category="productivity" aria-labelledby="project1-title">
+                <figure>
+                    <img class="project-image" src="images/taskmaster.svg" alt="TaskMaster app screenshot showing task list and calendar" width="600" height="350">
+                    <figcaption>TaskMaster — Productivity app (Task list + calendar)</figcaption>
+                </figure>
+                <div class="project-body">
+                    <h3 id="project1-title">TaskMaster — Productivity App</h3>
+                    <p>Full-stack single-page app for task management with offline-first support, real-time sync, and scheduling. Built with React, IndexedDB for offline storage, and a .NET Core REST API.</p>
+                    <p><a href="#" aria-label="View TaskMaster repository">Repository</a> • <a href="#" aria-label="View TaskMaster live demo">Live demo</a></p>
+                </div>
+            </article>
+
+            <article class="project" data-category="ecommerce" aria-labelledby="project2-title">
+                <figure>
+                    <img class="project-image" src="images/shopease.svg" alt="ShopEase e-commerce storefront mockup with product grid" width="600" height="350">
+                    <figcaption>ShopEase — E-commerce platform</figcaption>
+                </figure>
+                <div class="project-body">
+                    <h3 id="project2-title">ShopEase — E-commerce Platform</h3>
+                    <p>Scalable e-commerce platform with product management, shopping cart, and payments integration. Server-side rendered storefront and RESTful management API. Built with Node.js, Express, and PostgreSQL.</p>
+                    <p><a href="#" aria-label="View ShopEase repository">Repository</a> • <a href="#" aria-label="View ShopEase live demo">Live demo</a></p>
+                </div>
+            </article>
+
+            <article class="project" data-category="lms" aria-labelledby="project3-title">
+                <figure>
+                    <img class="project-image" src="images/studyportal.svg" alt="StudyPortal LMS dashboard showing courses and progress" width="600" height="350">
+                    <figcaption>StudyPortal — Learning Management System</figcaption>
+                </figure>
+                <div class="project-body">
+                    <h3 id="project3-title">StudyPortal — Learning Management System</h3>
+                    <p>Learning management system with course authoring, role-based access, and analytics. Implements server-side authentication, role permissions, and reporting. Built with ASP.NET Core and a React front-end.</p>
+                    <p><a href="#" aria-label="View StudyPortal repository">Repository</a> • <a href="#" aria-label="View StudyPortal live demo">Live demo</a></p>
+                </div>
+            </article>
+
+            </div> <!-- .projects-grid -->
+
+        </section>
+
+        <section id="skills" aria-labelledby="skills-heading">
+            <h2 id="skills-heading">Skills</h2>
+            <ul class="skills-list">
+                <li>HTML5, CSS3, JavaScript (ES6+)</li>
+                <li>React, Redux / State Management</li>
+                <li>C#, ASP.NET Core, Entity Framework</li>
+                <li>Node.js, Express, REST APIs</li>
+                <li>SQL (PostgreSQL, MySQL) & NoSQL (MongoDB)</li>
+                <li>Docker, CI/CD (GitHub Actions, Azure Pipelines)</li>
+                <li>Unit & Integration Testing (xUnit, Jest)</li>
+                <li>Accessibility (WCAG), Performance Optimization</li>
+                <li>Git, Agile workflows</li>
+            </ul>
+        </section>
+
+        <section id="contact" aria-labelledby="contact-heading">
+            <h2 id="contact-heading">Contact</h2>
+
+            <!--
+                Contact form: you can use Formspree (https://formspree.io/) or a similar service.
+                Replace the `action` value below with your form endpoint (e.g. https://formspree.io/f/your-id)
+            -->
+            <form id="contactForm" action="https://formspree.io/f/your-form-id" method="POST" aria-label="Contact form" class="contact-form">
+                <div class="form-row">
+                    <label for="name">Name</label>
+                    <input id="name" name="name" type="text" required aria-required="true">
+                </div>
+
+                <div class="form-row">
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" required aria-required="true">
+                </div>
+
+                <div class="form-row">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="6" required aria-required="true"></textarea>
+                </div>
+
+                <div class="form-row">
+                    <button type="submit" class="btn-primary">Send message</button>
+                </div>
+
+                <div id="contactStatus" role="status" aria-live="polite" style="margin-top:.5rem"></div>
+            </form>
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="year">2025</span> John Doe. Built with accessibility and SEO best practices.</p>
+        </div>
+    </footer>
+
+    <!-- Lightbox modal for project images -->
+    <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-label="Image preview">
+        <button id="lightboxClose" class="lightbox-close" aria-label="Close image preview">×</button>
+        <div class="lightbox-content">
+            <img id="lightboxImage" src="" alt="" />
+            <p id="lightboxCaption" class="lightbox-caption"></p>
+            <div id="lightboxDetails" class="lightbox-details" aria-live="polite"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
